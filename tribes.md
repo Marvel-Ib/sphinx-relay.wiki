@@ -7,7 +7,7 @@ group type = 2
 Scanning QR code will give you sphinx.chat://?action=tribe&uuid=xxxxx&host=tribes.sphinx.chat
 
 Then you can call https://{host}/tribes/{uuid} to get the full details to display:
-`
+```
 {
   name,
   description,
@@ -18,7 +18,7 @@ Then you can call https://{host}/tribes/{uuid} to get the full details to displa
   priceToJoin,
   pricePerMessage,
 }
-`
+```
 To actually join, you can POST to /tribe with the name,uuid,group_key,host,amount (amount is the priceToJoin), which will add that chat to your relay DB, and subscribe you to the group chat.
 
 ### sending message
