@@ -28,3 +28,10 @@ Rather than encrypting with the recipient's contact_key, you need to encrypt usi
 ### displaying messages:
 
 The "contact" for a message might NOT be in relay contacts table, or in device DB. Because of this, simply show the alias attached to the message 
+
+
+### create tribe
+![](http://evan.cool/imgz/create_tribe.png)
+
+### join tribe
+![](http://evan.cool/imgz/join_tribe.png)
