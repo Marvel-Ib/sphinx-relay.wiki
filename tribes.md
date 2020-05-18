@@ -35,3 +35,6 @@ The "contact" for a message might NOT be in relay contacts table, or in device D
 
 ### join tribe
 ![](http://evan.cool/imgz/join_tribe.png)
+
+### tags
+![](http://evan.cool/imgz/tags.png)
