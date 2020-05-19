@@ -19,7 +19,7 @@ Then you can call https://{host}/tribes/{uuid} to get the full details to displa
   pricePerMessage,
 }
 ```
-To actually join, you can POST to /tribe with the name,uuid,group_key,host,amount (amount is the priceToJoin), which will add that chat to your relay DB, and subscribe you to the group chat.
+To actually join, you can POST to /tribe with the **name**,**uuid**,**group_key**,**host**,**img**,**amount** (amount is the priceToJoin), which will add that chat to your relay DB, and subscribe you to the group chat.
 
 ### creating tribe
 
