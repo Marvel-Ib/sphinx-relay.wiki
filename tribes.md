@@ -21,6 +21,22 @@ Then you can call https://{host}/tribes/{uuid} to get the full details to displa
 ```
 To actually join, you can POST to /tribe with the name,uuid,group_key,host,amount (amount is the priceToJoin), which will add that chat to your relay DB, and subscribe you to the group chat.
 
+### creating tribe
+
+same POST to /group, with new params:
+```js
+{
+  is_tribe: true,   // lets just keep this true to start
+  is_listed: true,  // lets just keep this true to start
+  price_per_message: 100,
+  price_to_join: 100,
+  img: "https://asdf", // image URL
+  description: "hi",
+  tags: ["Bitcoin","Sphinx","Lightning"]
+}
+```
+
+
 ### sending message
 
 Rather than encrypting with the recipient's contact_key, you need to encrypt using the group_key of the group. And send a dictionary with {chat_id: encrypted_message} as the remote_text_map same as always. 
