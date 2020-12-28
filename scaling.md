@@ -11,6 +11,6 @@ Public tribes that publish unencrypted msgs
  - push notifications?
  - Where do you pull history from? Tribes server persistence, or tribe owner's relay?
 
-** no relay, no LND **
+**no relay, no LND**
 
  - pubkey could be generated in app, and if they upgrade to Lightning, their LND is spun up using that private key
