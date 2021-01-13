@@ -1,6 +1,6 @@
 # testing
 
-Time to get real and start testing our stack! Jesse is working on front-end testing setup, so we can run end-to-end tests of each part of our stack
+Time to start end-to-end testing our stack! Jesse is working on front-end testing setup, so we can run tests of each part of our stack from electron
 
 ### relay/memes/tribes
 
