@@ -1,9 +1,0 @@
-### multitenant
-
-Apps will need to make some changes:
-
-- the PUT contacts/tokens route requires "pubkey" in body now
-- "route_hint" is a new field on createContact route
-  - we will need to figure out a new "contact sharing" string that includes route hint
-- "owner_route_hint" on joinTribe route (if it exists on tribe server)
-- "self" contact no longer is guaranteed to have id=1. ALL places in apps where id=1 is checked need to be changed (to find self using pubkey instead)
