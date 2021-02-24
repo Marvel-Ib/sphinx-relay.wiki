@@ -9,3 +9,6 @@ Apps will need to make some changes:
 - "route_hint" is a new field on createContact route
   - we will need to figure out a new "contact sharing" string that includes route hint (pubkey:hub_pubkey:chan_id)
 - "owner_route_hint" on joinTribe route (if it exists on tribe server)
+
+### HUB needed changes
+- on signup endpoint response add new "pubkey" key with the node pubkey value (invite.node.pubkey)
