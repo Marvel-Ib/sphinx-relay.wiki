@@ -1,0 +1,42 @@
+
+
+***
+All nodes
+
+Sphinx uses the bitcoin lightning network to send and receive information. The lightning network is made up of thousands of computers running the lightning server software. Your raspberry pi running the lighting software (LND) is one of these nodes on the network.
+You node has to have a connection called a 'channel' to at least one other node in order to send and receive information. 
+A channel is a special bitcoin transaction that locks up bitcoin for use between two nodes.
+
+Is your node ready?
+ 1 Your node has to be in sync with the bitcoin blockchain in order to open a channel (this can be in normal or the faster neutrino mode)
+ 2 You have to have some bitcoin (recommend at least .01 or 100,000 satoshis)
+
+Now open a channel:
+You can connect to any node, but for your first channel you can link to one of ours to minimize errors:
+gameb_1: 023d70f2f76d283c6c4e58109ee3a2816eb9d8feb40b23d62469060a2b2867b77f@54.159.193.149:9735
+gameb_2: 03c8dfbf829eaeb0b6dab099d87fdf7f8faceb0c1b935cd243e8c1fb5af71361cf@3.234.251.85:9735
+
+Open a channel with Ride the Lightning:
+<screenshots>
+
+Open a channel with Thunderhub:
+<screenshots>
+
+Open a channel with LiT
+<screenshots>
+
+Open a channel manually:
+
+ 2 Before opening a channel, you need to connect to our node. Choose a node a run "lncli connect" and add one of the options above
+ 3 Open a channel to that node: "lncli openchannel --local_amt=100000 --push_amount=1200 --sat_per_byte=20"
+ 4 We use mempool.space to estimate the fee to set in the sat_per_byte option
+ 5 Copy the transaction ID and you can track when it gets confirmed on your node or using a website like mempool.space or blockstream.info (it's less private to use the websites than your home node)
+
+
+
+Umbrel with Sphinx on Android
+The current version of of Sphinx on android requires Orbot 
+
+
+
+Umbrel with Sphinx on iOS
