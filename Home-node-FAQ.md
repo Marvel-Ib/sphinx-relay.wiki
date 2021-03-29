@@ -8,13 +8,13 @@ You node has to have a connection called a 'channel' to at least one other node 
 A channel is a special bitcoin transaction that locks up bitcoin for use between two nodes.
 
 Is your node ready?
- 1 Your node has to be in sync with the bitcoin blockchain in order to open a channel (this can be in normal or the faster neutrino mode)
- 2 You have to have some bitcoin (recommend at least .01 or 100,000 satoshis)
+* Your node has to be in sync with the bitcoin blockchain in order to open a channel (this can be in normal or the faster neutrino mode)
+* You have to have some bitcoin (recommend at least .01 or 100,000 satoshis)
 
 Now open a channel:
 You can connect to any node, but for your first channel you can link to one of ours to minimize errors:
-gameb_1: 023d70f2f76d283c6c4e58109ee3a2816eb9d8feb40b23d62469060a2b2867b77f@54.159.193.149:9735
-gameb_2: 03c8dfbf829eaeb0b6dab099d87fdf7f8faceb0c1b935cd243e8c1fb5af71361cf@3.234.251.85:9735
+* gameb_1: 023d70f2f76d283c6c4e58109ee3a2816eb9d8feb40b23d62469060a2b2867b77f@54.159.193.149:9735
+* gameb_2: 03c8dfbf829eaeb0b6dab099d87fdf7f8faceb0c1b935cd243e8c1fb5af71361cf@3.234.251.85:9735
 
 Open a channel with Ride the Lightning:
 <screenshots>
