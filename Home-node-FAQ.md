@@ -37,7 +37,8 @@ Open a channel manually:
 Umbrel with Sphinx on Android
 The current version of of Sphinx on android requires Orbot 
 1. Download Sphinx for Android, Linux, or Windows -> https://sphinx.chat
-2. or Install on iOS or MacOS from the App store
+2. Install Orbot
+3. Configure Orbot with VPN On and IPv6 Disabled
 
 <screenshots of setting>
 
@@ -45,3 +46,4 @@ The current version of of Sphinx on android requires Orbot
 
 
 Umbrel with Sphinx on iOS
+* Search for "Sphinx Chat" on the App Store for iOS or MacOS
