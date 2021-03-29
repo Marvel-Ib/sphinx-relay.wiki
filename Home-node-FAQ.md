@@ -27,15 +27,20 @@ Open a channel with LiT
 
 Open a channel manually:
 
- 2 Before opening a channel, you need to connect to our node. Choose a node a run "lncli connect" and add one of the options above
- 3 Open a channel to that node: "lncli openchannel --local_amt=100000 --push_amount=1200 --sat_per_byte=20"
- 4 We use mempool.space to estimate the fee to set in the sat_per_byte option
- 5 Copy the transaction ID and you can track when it gets confirmed on your node or using a website like mempool.space or blockstream.info (it's less private to use the websites than your home node)
+1. Before opening a channel, you need to connect to our node. Choose a node a run "lncli connect" and add one of the options above
+2. Open a channel to that node: "lncli openchannel --local_amt=100000 --push_amount=1200 --sat_per_byte=20"
+3. We use mempool.space to estimate the fee to set in the sat_per_byte option
+4. Copy the transaction ID and you can track when it gets confirmed on your node or using a website like mempool.space or blockstream.info (it's less private to use the websites than your home node)
 
 
 
 Umbrel with Sphinx on Android
 The current version of of Sphinx on android requires Orbot 
+1. Download Sphinx for Android, Linux, or Windows -> https://sphinx.chat
+2. or Install on iOS or MacOS from the App store
+
+<screenshots of setting>
+
 
 
 
