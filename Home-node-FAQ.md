@@ -29,13 +29,7 @@ Important:
 
 
 
-Open a channel manually:
-
-1. Before opening a channel, you need to connect to our node. Choose a node a run "lncli connect" and add one of the options above
-2. Open a channel to that node: "lncli openchannel --local_amt=100000 --push_amount=1200 --sat_per_byte=20"
-3. We use mempool.space to estimate the fee to set in the sat_per_byte option
-4. Copy the transaction ID and you can track when it gets confirmed on your node or using a website like mempool.space or blockstream.info (it's less private to use the websites than your home node)
-
+Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
 
 Umbrel with Sphinx on Android
