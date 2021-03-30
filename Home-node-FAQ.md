@@ -13,8 +13,9 @@ Is your node ready?
 
 Now open a channel:
 You can connect to any node, but for your first channel you can link to one of ours to minimize errors:
-* gameb_1: 023d70f2f76d283c6c4e58109ee3a2816eb9d8feb40b23d62469060a2b2867b77f@54.159.193.149:9735
+
 * gameb_2: 03c8dfbf829eaeb0b6dab099d87fdf7f8faceb0c1b935cd243e8c1fb5af71361cf@3.234.251.85:9735
+* gameb_1: 023d70f2f76d283c6c4e58109ee3a2816eb9d8feb40b23d62469060a2b2867b77f@54.159.193.149:9735
 
 
 Open a channel with Thunderhub:
