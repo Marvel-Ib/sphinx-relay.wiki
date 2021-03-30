@@ -20,7 +20,7 @@ Copy the transaction ID and you can track when it gets confirmed on your node or
 
 ---
 
-Once your channel is confirmed, update your channel policy:
+Once your channel is **confirmed**, update your channel policy:
 
 `chan_point` refers to the `channel_point` of your channel in the `listchannels` command
 ```
