@@ -28,7 +28,6 @@ Important:
 *  Make sure to select "Public" as the channel unless you know how to share routing hints with your contacts.
 
 
-<screenshots>
 
 
 Open a channel manually:
