@@ -23,11 +23,7 @@ You can connect to any node, but for your first channel you can link to one of o
 Open a channel with [Thunderhub](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-with-Thunderhub)
 
 Important:
-*  RTL currently does not support pushing sats to the other nodes when opening a channel
-*  Channel size should be 50,000 sats or higher
-*  The "push" amount to our routing node should be 2% since 1% is set aside as a channel reserve and is unusable
-*  Make sure to select Auto for the Fee option to pay for the transaction to be recorded unless you are confident in setting a specific fee.
-*  Make sure to select "Public" as the channel unless you know how to share routing hints with your contacts.
+*  RTL currently does not support pushing sats to the other nodes when opening a channel, we recommend using Thunderhub
 
 Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
