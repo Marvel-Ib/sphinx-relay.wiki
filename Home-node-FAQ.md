@@ -7,7 +7,8 @@ Sphinx uses the bitcoin lightning network to send and receive information. The l
 You node has to have a connection called a 'channel' to at least one other node in order to send and receive information. 
 A channel is a special bitcoin transaction that locks up bitcoin for use between two nodes.
 
-Is your node ready?
+## Is your node ready?
+
 * Your node has to be in sync with the bitcoin blockchain in order to open a channel (this can be in normal or the faster neutrino mode)
 * You have to have some bitcoin (recommend at least .01 or 100,000 satoshis)
 
@@ -17,6 +18,7 @@ You can connect to any node, but for your first channel you can link to one of o
 * gameb_2: 03c8dfbf829eaeb0b6dab099d87fdf7f8faceb0c1b935cd243e8c1fb5af71361cf@3.234.251.85:9735
 * gameb_1: 023d70f2f76d283c6c4e58109ee3a2816eb9d8feb40b23d62469060a2b2867b77f@54.159.193.149:9735
 
+## Opening a channel
 
 Open a channel with [Thunderhub](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-with-Thunderhub)
 
@@ -27,10 +29,11 @@ Important:
 *  Make sure to select Auto for the Fee option to pay for the transaction to be recorded unless you are confident in setting a specific fee.
 *  Make sure to select "Public" as the channel unless you know how to share routing hints with your contacts.
 
-
-
 Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
+---
+
+## Apps
 
 Umbrel with Sphinx on Android
 The current version of of Sphinx on android requires Orbot 
