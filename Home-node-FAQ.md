@@ -1,7 +1,6 @@
 
 
-***
-All nodes
+## All nodes
 
 Sphinx uses the bitcoin lightning network to send and receive information. The lightning network is made up of thousands of computers running the lightning server software. Your raspberry pi running the lighting software (LND) is one of these nodes on the network.
 You node has to have a connection called a 'channel' to at least one other node in order to send and receive information. 
