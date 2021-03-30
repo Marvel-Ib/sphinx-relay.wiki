@@ -6,10 +6,15 @@
 
 ![](https://sphinx-instructions.s3.amazonaws.com/thunderhub-2.png)
 
-## Click on the "Open" option in the "Manual" side
+## Click on the "Open" option in the "Manual" section
 
 ![](https://sphinx-instructions.s3.amazonaws.com/thunderhub-3.png)
 
 ## Fill in the details to open a channel like the following
+
+*  Channel size should be 50,000 sats or higher
+*  The "push" amount to our routing node should be 2% since 1% is set aside as a channel reserve and is unusable
+*  Make sure to select Auto for the Fee option to pay for the transaction to be recorded unless you are confident in setting a specific fee.
+*  Make sure to select "Public" as the channel unless you know how to share routing hints with your contacts.
 
 ![](https://sphinx-instructions.s3.amazonaws.com/thunderhub-4.png)
