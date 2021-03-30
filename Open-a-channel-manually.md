@@ -16,7 +16,11 @@ Open a channel to our node, keep in mind that:
 lncli openchannel SPHINX_PEER_PUBKEY --local_amt=100000 --push_amt=2000 --sat_per_byte=50
 ```
 
-Update your channel policy:
+Copy the transaction ID and you can track when it gets confirmed on your node or using a website like mempool.space or blockstream.info (it's less private to use the websites than your home node)
+
+---
+
+Once your channel is confirmed, update your channel policy:
 
 `chan_point` refers to the `channel_point` of your channel in the `listchannels` command
 ```
