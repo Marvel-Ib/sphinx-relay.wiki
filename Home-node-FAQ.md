@@ -26,6 +26,10 @@ Important:
 
 Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
+## What's next?
+
+After opening a channel, please ping us in our Telegram group so we can lower the fees on our side for a smooth messaging time :)
+
 ---
 
 ## Apps
