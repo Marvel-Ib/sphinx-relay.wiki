@@ -30,6 +30,12 @@ Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-c
 
 After opening a channel, please ping us in our Telegram group so we can lower the fees on our side for a smooth messaging time :)
 
+## FAQ's
+
+- How do I create a tribe?
+
+Please follow [this guide](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tribe) on how you can create a tribe.
+
 ---
 
 ## Apps
