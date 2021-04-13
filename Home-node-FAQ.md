@@ -28,7 +28,7 @@ Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-c
 
 ## What's next?
 
-Once your channel is active, we will automatically update the fees on our side so you can chat for free! The script runs every 15 minutes so be patient while the robots take care of it 🤖 
+Once your channel is active, we will automatically update the fees on our side so you can chat for free! The script runs every 15 minutes so be patient while the robots take care of it 🤖. If you feel your fees were not lowered, ping us in TG, robots make mistakes too!
 
 ## FAQ's
 
