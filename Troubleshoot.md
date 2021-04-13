@@ -3,7 +3,7 @@ You can find answers for frequently asked questions!
 # Before we start;
 
 Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including Relay and Sphinx. 
-> You can find latest versions of applications in [App Store](https://www.apple.com/app-store/) and in [our website.](https://sphinx.chat/)
+> You can find latest version of Sphinx in [App Store](https://www.apple.com/app-store/) and in [our website.](https://sphinx.chat/)
 
 # Android
 
