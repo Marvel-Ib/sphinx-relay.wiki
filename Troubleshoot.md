@@ -33,4 +33,4 @@ or
 
 To check the logs in your Umbrel, you can log in to your Umbrel dashboard, go to Settings, click on the 3 dots and “view system logs”
 
-![https://photos.app.goo.gl/q2XUW8wXtJAvK8g28](Umbrel Log)
+![](https://photos.app.goo.gl/q2XUW8wXtJAvK8g28)
