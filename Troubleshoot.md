@@ -54,7 +54,7 @@ Or alternatively you can visit this url (if you are connected to the same networ
 There will be two different bolts in Sphinx app;
 
 1. The one next to your sats shows **connection status of your node**. 
-2. Other one, appears in chat box of other people or tribes shows **connection status of your node to other nodes.**
+2. Other one, appears in chat box of other people or tribes and shows **connection status of your node to other nodes.**
 
 If it is green, **leave the tribe and rejoin.**
 
