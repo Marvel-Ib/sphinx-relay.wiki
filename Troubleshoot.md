@@ -30,4 +30,5 @@ or
 `sudo tail -f /var/log/syslog`
 
 ### Umbrel 
-`umbrelonionadress/**logs/?filter=sphinx-relay**`
+
+To check the logs in your Umbrel, you can log in to your Umbrel dashboard, go to Settings, click on the 3 dots and “view system logs”, same with myNode on yours and show what a log looks like for example, remember you can add the grep command too
