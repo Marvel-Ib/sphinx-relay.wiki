@@ -23,11 +23,11 @@ Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including
 # How to check logs?
 
 ### For MyNode and Raspiblitz 
-`sudo tail -f /var/log/syslog.1`
+`sudo tail -f /var/log/syslog.1 | grep sphinx`
 
 or
 
-`sudo tail -f /var/log/syslog`
+`sudo tail -f /var/log/syslog |grep sphinx`
 
 ### For Umbrel 
 
