@@ -56,7 +56,7 @@ If it is green, **leave the tribe and rejoin.**
 If it is orange, **it is a routing issue** and there might be a few different reasons. Try following;
 
 * Ideally solution would be opening a channel with our nodes and lowering routing fees to 0. Voilá, enjoy free messaging on Sphinx. 
-* Detailed instructions can be found here; [Open a channel manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
+* Detailed instructions can be found here to open a channel; [Open a channel manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
  
 
