@@ -49,14 +49,14 @@ Or alternatively you can visit this url (if you are connected to the same networ
 
 ### Is the bolt showing orange or green? 
 
-![boltcolor](https://lh3.googleusercontent.com/Zl-chf5srI6tMeavbeOAwLEx3NFmfzoW3klA7o50NxOxuXkme3TJh9S1vmv3WIEOSNAwbx1sgSj8tLvzJF4SktfouHhej-3lvfcUWoXwOaHJ2S--pwZcxU8MGC84M0q25amVCQw56coWU5MA0l7ekrVhIBQlBpCZ4LRpWn-czw47460Jh_bI-lTDiJyX27CO2GBXzJuP73i58p-YYjj6pZlE6NDGbkhJZjGsOf8O00RmE7ckkOyKjeGPTf6uxF5WTer3nLShVWY2T5o6D0FbSOz2hGQwtdUWNBiPf1j7zKF6J-kBtBAlQrTXo5s-Cz0tUO_alXR4cmGSfoPn2K9IcuCPR4SACuzFEwBXQKn270KZcddxTrYC1fPuGMwaDwY0Y4X-LibOfm0gsr_k07b2wUMaoYoYVI1jRWgB27ldw0FEdL5lvtXSnNEEUfZJ5bPFgTBFye3fnqJ7XUFoDGsikeAvXFiL53Y_-8_nLhz-4svXSkLAhBB6GrUlir3Fkzar3jeV5vGgaWbqBy9ywDayQFcWU1HaPFCKc4QA5kaFdB1tygC8jtlh6C2_0FR-l8eCUDINqKQcu1WPGaV5xC8v5HHLJ6nFoQya5G2zUaaIdzhYq6RokUj7vSELHrJTOw0Gv7bT6P0ryC5HQuzR6GxDGCMQSm2W3i8luydSgAOWIVmpMDKcRMOmtdUzLkFvwvoQYrkUR9U6wRMQFRxWNz6qvKk=w700-h116-no?authuser=2)
+![boltcolor](https://lh3.googleusercontent.com/L86GI37rhpZSVC-Ihwme3H8c6BUTsLGhadbh7_VlVt2yltnlgAS23hWP-N929M0-2iVH6Ehz5dPA8r2VNImdapI86x8FxPDGLYCpnqxhXRxStn1mPbYhpN9YWm2gD72c8_jeg8xXeTks1Cd3IL2REaLFApe10uWz2BuJdZCpee5Mh0ya71RVIVibGcEndIbccZubZuxXOqV-l95m7aBdwEbDuYzGdybUpoSHw5sSifM4LcUwYsqNEHS1ARPhGUCmiwB3HYuwcxtVXTbT21W35oHbkjYSwjOsaM9x6OMRO6mobE0EBfaTmfACUJLHpyxROvbrPpBcryLCjyqenzxfGzWKtVadmiYoUxmCz1pTgGSWbRhIigTFcnu55Rf_WQm3p39k1H_HiHqjGmlN-phHCyr2KaWRFUGGNJoPyajuJCUIQjkk74o1MxyoyfhW14AmxfaXW7yR_hmwQV7V4zMzUb5kHO8ecfsXm3UvlX6PE1Ip0oiOONdK31FdQbKyfuwgmXkVk5egv8vNEg6xobm6SwxW3biNq8l3r1lRtGq7QhyflrDmqrCoXhmtuhGdzytcu5JCW3zZ4TwBObL1IAVNWfeB28OSU96wj3nkLxI4dROIWcKUOblPrYeZrt77aSSz7Ni2_vY1wwn23bSCm-mbxWLIrYEjUy-WDupjYeHkMhWPuN8By2qR9bRRQcC1jWf-g9ErYlXU8inwm_iLbmMPg84=w1150-h132-no?authuser=2)
 
-* If it is green, **leave the tribe and rejoin.**
+If it is green, **leave the tribe and rejoin.**
 
-* If it is orange, **it is a routing issue** and there might be a few different reasons. 
+If it is orange, **it is a routing issue** and there might be a few different reasons. Try following;
 
-> * Ideally solution would be opening a channel with our nodes and lowering routing fees to 0. Voilá, enjoy free messaging on Sphinx. 
-> * Detailed instructions can be found here; [Open a channel manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
+* Ideally solution would be opening a channel with our nodes and lowering routing fees to 0. Voilá, enjoy free messaging on Sphinx. 
+* Detailed instructions can be found here; [Open a channel manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
  
 
