@@ -1,4 +1,4 @@
-You can find answers for frequently ask questions! 
+You can find answers for frequently asked questions! 
 
 
 # Android
