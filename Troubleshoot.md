@@ -34,3 +34,7 @@ or
 To check the logs in your Umbrel, you can log in to your Umbrel dashboard, go to Settings, click on the 3 dots and “view system logs”
 
 ![umbrellog](https://lh3.googleusercontent.com/LVJb48Prrh7THIyTqRqC4efvJA06L9OtKB5HRQCzWSlO0V-PofVGJLUi5ZcFboykeDH8J4eWFQ9qyT-jv0_PoOKIRoW9C8TeYYC9WLCAIx5eMfTdwMXMRuSwhXHeQicpcMRBxV4sdRqriigr-c0hQgNIHJBONdKWo6lkmDwRJnBqqBwW8kI0XmOb__Nu5BDbyh0EhMFMp9ARB7g0oXvzxlhLX6xQulPY2Xr3ZYdtANWZDmSj-FDX-CQY0QFmyH-MXHXj9yE9k07PzYGwizCXTfBn_EeJLF2tYzuGH4mvrs5CQCJRpnyv2crmqU4LMt02XQDPRnAONeHQs81EOr8fj006x7yx_ILnpu4cdgpshbuf5321wFBEkl0H3Tf-6WdkFCuiYX8LTlim89dw1-_LMVad693WYQBSjCKiaeiYHE9TyRy5VvhWZ7dElq4vGZj7XbFmPnZsOq62N5CMbyK0lxGjpnyo1kGRrFHdp4zXQW8yXkco9mUNXQm7J3vfEDojnQ675hYNMJz_rmlAlMyWdP2x-NeOCoCB241erpuXNU0EY5MODEiJA_4WtV7490JuCcArOg1rkhosCuJyVHslSCPSXTE6iJG8xiiQhFC-ECE4nim30g788FmhRyrjwsPkaTkpx--5nnSnTdqk8JBINCxehUjXnzAMDTB6GzoN4HxcNXcnZiTy7CEnCd4xD7MBYCO4fNf7BtUizrjR0h9wGbY=w1930-h572-no?authuser=2)
+
+Or alternatively you can visit this url (if you are connected to the same network);
+
+`http://umbrel.local/logs/?filter=sphinx-relay`
