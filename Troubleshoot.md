@@ -25,8 +25,10 @@ You can find answers for frequently asked questions!
 
 ### For MyNode and Raspiblitz 
 `sudo tail -f /var/log/syslog.1`
-OR
+
+or
+
 `sudo tail -f /var/log/syslog`
 
 ### Umbrel 
-umbrelonionadress/**logs/?filter=sphinx-relay**
+`umbrelonionadress/**logs/?filter=sphinx-relay**`
