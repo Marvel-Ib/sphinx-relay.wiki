@@ -51,6 +51,11 @@ Or alternatively you can visit this url (if you are connected to the same networ
 
 ![boltcolor](https://lh3.googleusercontent.com/L86GI37rhpZSVC-Ihwme3H8c6BUTsLGhadbh7_VlVt2yltnlgAS23hWP-N929M0-2iVH6Ehz5dPA8r2VNImdapI86x8FxPDGLYCpnqxhXRxStn1mPbYhpN9YWm2gD72c8_jeg8xXeTks1Cd3IL2REaLFApe10uWz2BuJdZCpee5Mh0ya71RVIVibGcEndIbccZubZuxXOqV-l95m7aBdwEbDuYzGdybUpoSHw5sSifM4LcUwYsqNEHS1ARPhGUCmiwB3HYuwcxtVXTbT21W35oHbkjYSwjOsaM9x6OMRO6mobE0EBfaTmfACUJLHpyxROvbrPpBcryLCjyqenzxfGzWKtVadmiYoUxmCz1pTgGSWbRhIigTFcnu55Rf_WQm3p39k1H_HiHqjGmlN-phHCyr2KaWRFUGGNJoPyajuJCUIQjkk74o1MxyoyfhW14AmxfaXW7yR_hmwQV7V4zMzUb5kHO8ecfsXm3UvlX6PE1Ip0oiOONdK31FdQbKyfuwgmXkVk5egv8vNEg6xobm6SwxW3biNq8l3r1lRtGq7QhyflrDmqrCoXhmtuhGdzytcu5JCW3zZ4TwBObL1IAVNWfeB28OSU96wj3nkLxI4dROIWcKUOblPrYeZrt77aSSz7Ni2_vY1wwn23bSCm-mbxWLIrYEjUy-WDupjYeHkMhWPuN8By2qR9bRRQcC1jWf-g9ErYlXU8inwm_iLbmMPg84=w1150-h132-no?authuser=2)
 
+There will be two different bolts in Sphinx app;
+
+1. The one next to your sats shows **connection status of your node**. 
+2. Other one, appears in chat box of other people or tribes shows **connection status of your node to other nodes.**
+
 If it is green, **leave the tribe and rejoin.**
 
 If it is orange, **it is a routing issue** and there might be a few different reasons. Try following;
