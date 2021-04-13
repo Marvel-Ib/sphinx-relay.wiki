@@ -33,7 +33,7 @@ or
 
 To check the logs in your Umbrel, you can log in to your Umbrel dashboard, go to Settings, click on the 3 dots and “view system logs”
 
-![umbrellog](https://lh3.googleusercontent.com/LVJb48Prrh7THIyTqRqC4efvJA06L9OtKB5HRQCzWSlO0V-PofVGJLUi5ZcFboykeDH8J4eWFQ9qyT-jv0_PoOKIRoW9C8TeYYC9WLCAIx5eMfTdwMXMRuSwhXHeQicpcMRBxV4sdRqriigr-c0hQgNIHJBONdKWo6lkmDwRJnBqqBwW8kI0XmOb__Nu5BDbyh0EhMFMp9ARB7g0oXvzxlhLX6xQulPY2Xr3ZYdtANWZDmSj-FDX-CQY0QFmyH-MXHXj9yE9k07PzYGwizCXTfBn_EeJLF2tYzuGH4mvrs5CQCJRpnyv2crmqU4LMt02XQDPRnAONeHQs81EOr8fj006x7yx_ILnpu4cdgpshbuf5321wFBEkl0H3Tf-6WdkFCuiYX8LTlim89dw1-_LMVad693WYQBSjCKiaeiYHE9TyRy5VvhWZ7dElq4vGZj7XbFmPnZsOq62N5CMbyK0lxGjpnyo1kGRrFHdp4zXQW8yXkco9mUNXQm7J3vfEDojnQ675hYNMJz_rmlAlMyWdP2x-NeOCoCB241erpuXNU0EY5MODEiJA_4WtV7490JuCcArOg1rkhosCuJyVHslSCPSXTE6iJG8xiiQhFC-ECE4nim30g788FmhRyrjwsPkaTkpx--5nnSnTdqk8JBINCxehUjXnzAMDTB6GzoN4HxcNXcnZiTy7CEnCd4xD7MBYCO4fNf7BtUizrjR0h9wGbY=w1930-h572-no?authuser=2)
+![umbrellog](https://sphinx-instructions.s3.amazonaws.com/troubleshoot/umbrel-settings.png)
 
 Or alternatively you can visit this url (if you are connected to the same network);
 
@@ -47,7 +47,7 @@ Or alternatively you can visit this url (if you are connected to the same networ
 
 ## Can't see messages in tribes?
 
-![boltcolor](https://lh3.googleusercontent.com/L86GI37rhpZSVC-Ihwme3H8c6BUTsLGhadbh7_VlVt2yltnlgAS23hWP-N929M0-2iVH6Ehz5dPA8r2VNImdapI86x8FxPDGLYCpnqxhXRxStn1mPbYhpN9YWm2gD72c8_jeg8xXeTks1Cd3IL2REaLFApe10uWz2BuJdZCpee5Mh0ya71RVIVibGcEndIbccZubZuxXOqV-l95m7aBdwEbDuYzGdybUpoSHw5sSifM4LcUwYsqNEHS1ARPhGUCmiwB3HYuwcxtVXTbT21W35oHbkjYSwjOsaM9x6OMRO6mobE0EBfaTmfACUJLHpyxROvbrPpBcryLCjyqenzxfGzWKtVadmiYoUxmCz1pTgGSWbRhIigTFcnu55Rf_WQm3p39k1H_HiHqjGmlN-phHCyr2KaWRFUGGNJoPyajuJCUIQjkk74o1MxyoyfhW14AmxfaXW7yR_hmwQV7V4zMzUb5kHO8ecfsXm3UvlX6PE1Ip0oiOONdK31FdQbKyfuwgmXkVk5egv8vNEg6xobm6SwxW3biNq8l3r1lRtGq7QhyflrDmqrCoXhmtuhGdzytcu5JCW3zZ4TwBObL1IAVNWfeB28OSU96wj3nkLxI4dROIWcKUOblPrYeZrt77aSSz7Ni2_vY1wwn23bSCm-mbxWLIrYEjUy-WDupjYeHkMhWPuN8By2qR9bRRQcC1jWf-g9ErYlXU8inwm_iLbmMPg84=w1150-h132-no?authuser=2)
+![boltcolor](https://sphinx-instructions.s3.amazonaws.com/troubleshoot/tribe-bolt-example.png)
 
 There will be two different bolts in Sphinx app;
 
