@@ -27,7 +27,7 @@ Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including
 
 or
 
-`sudo tail -f /var/log/syslog |grep sphinx`
+`sudo tail -f /var/log/syslog | grep sphinx`
 
 ### For Umbrel 
 
