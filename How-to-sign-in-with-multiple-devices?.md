@@ -10,7 +10,7 @@ With the generated you can register as New User.
 
 You will need to backup your key with following;
 
-Sphinx > Profile > Backup your key
+`Sphinx > Profile > Backup your key`
 
 With the backed up key, you can login from different devices simultaneously. 
 
