@@ -14,9 +14,6 @@ You can find answers for frequently asked questions!
 * Sphinx app in VPN
 * Settings in Orbot, disable “Prefer IPv6 Connections”
 
-
-
-
 # Windows 
 
 ### Windows connection is not working over Tor? 
@@ -24,6 +21,12 @@ You can find answers for frequently asked questions!
 * Make sure that you are using [Tallow](https://reqrypt.org/tallow.html) to route the traffic over Tor.
 
 
+# How to check logs?
 
+### For MyNode and Raspiblitz 
+`sudo tail -f /var/log/syslog.1`
+`OR`
+`sudo tail -f /var/log/syslog`
 
-
+### Umbrel 
+umbrelonionadress/**logs/?filter=sphinx-relay**
