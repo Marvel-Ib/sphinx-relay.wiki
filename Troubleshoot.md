@@ -22,12 +22,18 @@ Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including
 
 # How to check logs?
 
-### For MyNode and Raspiblitz 
+### For MyNode
 `sudo tail -f /var/log/syslog.1 | grep sphinx`
 
 or
 
 `sudo tail -f /var/log/syslog | grep sphinx`
+
+### For Raspiblitz
+
+Show the last 100 log lines (the -nX specifies the amount of lines)
+
+`sudo journalctl -u sphinxrelay -b --no-pager -n100`
 
 ### For Umbrel 
 
