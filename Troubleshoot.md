@@ -2,9 +2,8 @@ You can find answers for frequently asked questions!
 
 # Before we start;
 
-1. Make sure that your software is all updated, including Relay and Sphinx. 
+Make sure that your software is all updated, including Relay and Sphinx. 
 > You can find latest versions of applications in [App Store](https://www.apple.com/app-store/) and in [our website.](https://sphinx.chat/)
-2. Updating your operation system is also a must.
 
 # Android
 
