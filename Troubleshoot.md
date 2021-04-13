@@ -38,3 +38,25 @@ To check the logs in your Umbrel, you can log in to your Umbrel dashboard, go to
 Or alternatively you can visit this url (if you are connected to the same network);
 
 `http://umbrel.local/logs/?filter=sphinx-relay`
+
+
+***
+
+
+# Once you are in Sphinx
+
+## Can't see messages in tribes?
+
+### Is the bolt showing orange or green? 
+
+![boltcolor](https://lh3.googleusercontent.com/Zl-chf5srI6tMeavbeOAwLEx3NFmfzoW3klA7o50NxOxuXkme3TJh9S1vmv3WIEOSNAwbx1sgSj8tLvzJF4SktfouHhej-3lvfcUWoXwOaHJ2S--pwZcxU8MGC84M0q25amVCQw56coWU5MA0l7ekrVhIBQlBpCZ4LRpWn-czw47460Jh_bI-lTDiJyX27CO2GBXzJuP73i58p-YYjj6pZlE6NDGbkhJZjGsOf8O00RmE7ckkOyKjeGPTf6uxF5WTer3nLShVWY2T5o6D0FbSOz2hGQwtdUWNBiPf1j7zKF6J-kBtBAlQrTXo5s-Cz0tUO_alXR4cmGSfoPn2K9IcuCPR4SACuzFEwBXQKn270KZcddxTrYC1fPuGMwaDwY0Y4X-LibOfm0gsr_k07b2wUMaoYoYVI1jRWgB27ldw0FEdL5lvtXSnNEEUfZJ5bPFgTBFye3fnqJ7XUFoDGsikeAvXFiL53Y_-8_nLhz-4svXSkLAhBB6GrUlir3Fkzar3jeV5vGgaWbqBy9ywDayQFcWU1HaPFCKc4QA5kaFdB1tygC8jtlh6C2_0FR-l8eCUDINqKQcu1WPGaV5xC8v5HHLJ6nFoQya5G2zUaaIdzhYq6RokUj7vSELHrJTOw0Gv7bT6P0ryC5HQuzR6GxDGCMQSm2W3i8luydSgAOWIVmpMDKcRMOmtdUzLkFvwvoQYrkUR9U6wRMQFRxWNz6qvKk=w700-h116-no?authuser=2)
+
+* If it is green, **leave the tribe and rejoin.**
+
+* If it is orange, **it is a routing issue** and there might be a few different reasons. 
+
+> * Ideally solution would be opening a channel with our nodes and lowering routing fees to 0. Voilá, enjoy free messaging on Sphinx. 
+> * Detailed instructions can be found here; [Open a channel manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
+
+ 
+
