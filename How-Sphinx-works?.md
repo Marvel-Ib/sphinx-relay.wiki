@@ -61,7 +61,8 @@ If you are interested in monetizing your podcasts or listening to podcasts witho
 Check out the Sphinx Tribes, ideally use a filter for tribes with podcast tags and join one of them. 
 
 * Decide how much you would like to contribute to podcaster by **Podcast: sats per minute**
-* Quote on podcast to comment on it. (button with Quote symbol on it)* Send sats with boost button! (green button with arrow on it)
+* Quote on podcast to comment on it. (button with Quote symbol on it)
+* Send sats with boost button! (green button with arrow on it)
 
 ### Become a Podcaster
 
