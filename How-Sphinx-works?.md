@@ -6,7 +6,8 @@ Whenever you send a direct message to someone in Sphinx, you will be charged 3 s
 
 ### What is a tribe?
 
-Tribes are groups created by Sphinx users to discuss, share and get paid for their podcasts! You can find variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code! You are in, in no time! Enjoy listening podcast anonymously! 
+Tribes are groups created by Sphinx users to discuss, share and get paid for their podcasts! 
+You can find variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code! You are in, in no time! Enjoy listening podcast anonymously! 
 
 ### How to create a tribe?
 
