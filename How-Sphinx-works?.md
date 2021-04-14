@@ -30,6 +30,4 @@ Check it out [here.](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tr
 * **Price per Message:** Price to be paid by a user every time they message in the Tribe.
 * **Amount to Stake:** (Anti Spam Feature): Amount of sats to be "held" by the Tribe per message, works in conjunction with Time to Stake. If the owner of the tribes decides you're spamming, they can kick you out of the Tribe and keep your "Amount to Stake".
 
-
-
-
+## Podcasting in Sphinx
