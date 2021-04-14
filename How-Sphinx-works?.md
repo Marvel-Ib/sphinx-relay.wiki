@@ -51,4 +51,18 @@ Check it out [here.](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tr
 
 Find the tribe you want to leave on your contact list, click and open it. Now you are in the tribe, click the title. It will take you a new page, in this page click the 'three dot expansion' and you will see 'Exit Tribe' option. 
 
-## Podcasting in Sphinx
+
+## Podcasts in Sphinx
+
+If you are interested in monetizing your podcasts or listening to podcasts without ads, you have to check out Sphinx Podcasts. 
+
+### Listening Podcasts
+
+Check out the Sphinx Tribes, ideally use a filter for tribes with podcast tags and join one of them. 
+
+* Decide how much you would like to contribute to podcaster by **Podcast: sats per minute**
+* Quote on podcast to comment on it. (button with Quote symbol on it)* Send sats with boost button! (green button with arrow on it)
+
+### Become a Podcaster
+
+To share your podcasts, you will need to create a new tribe. We have a dedicated doc for [Creating a Tribe](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tribe)
