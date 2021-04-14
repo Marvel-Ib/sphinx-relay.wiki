@@ -7,7 +7,7 @@ Whenever you send a direct message to someone in Sphinx, you will be charged 3 s
 ### What is a tribe?
 
 Tribes are groups created by Sphinx users to discuss, share and get paid for their podcasts! 
-You can find variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code! You are in, in no time! Enjoy listening podcast anonymously! 
+You can find variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code from your phone or just click join! You are in, in no time! Enjoy listening podcast anonymously! 
 
 ### How to create a tribe?
 
@@ -15,6 +15,7 @@ Check it out [here.](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tr
 
 * **Price to Join:** Price to be paid to join a tribe.
 * **Price per Message:** Price to be paid by a user every time they message in the Tribe.
+* **Amount to Stake:** (Anti Spam Feature): Amount of sats to be "held" by the Tribe per message, works in conjunction with Time to Stake. If the owner of the tribes decides you're spamming, they can kick you out of the Tribe and keep your "Amount to Stake".
 
 
 
