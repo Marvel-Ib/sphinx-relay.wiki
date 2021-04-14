@@ -13,6 +13,8 @@ There will be two different bolts in Sphinx app;
 
 Is the bolt orange? Better check [this article.](https://github.com/stakwork/sphinx-relay/wiki/Troubleshoot#cant-see-messages-in-tribes)
 
+### Paid Messages and Boosting
+
 ## Sphinx Tribes
 
 ### What is a tribe?
