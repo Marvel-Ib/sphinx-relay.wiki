@@ -47,4 +47,8 @@ Check it out [here.](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tr
 * **Price per Message:** Price to be paid by a user every time they message in the Tribe.
 * **Amount to Stake:** (Anti Spam Feature): Amount of sats to be "held" by the Tribe per message, works in conjunction with Time to Stake. If the owner of the tribes decides you're spamming, they can kick you out of the Tribe and keep your "Amount to Stake".
 
+### How to exit a tribe?
+
+Find the tribe you want to leave on your contact list, click and open it. Now you are in the tribe, click the title. It will take you a new page, in this page click the 'three dot expansion' and you will see 'Exit Tribe' option. 
+
 ## Podcasting in Sphinx
