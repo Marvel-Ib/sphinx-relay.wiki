@@ -49,14 +49,14 @@ Check it out [here.](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tr
 
 ### How to exit a tribe?
 
-Find the tribe you want to leave on your contact list, click and open it. Now you are in the tribe, click the title. It will take you a new page, in this page click the 'three dot expansion' and you will see 'Exit Tribe' option. 
+Find the tribe you want to leave on your contact list, click and open it. Now you are in the tribe, click the title. It will take you a new screen, in this page click the 'three dot expansion' and you will see 'Exit Tribe' option. 
 
 
 ## Podcasts in Sphinx
 
-If you are interested in monetizing your podcasts or listening to podcasts without ads, you have to check out Sphinx Podcasts. 
+If you are interested in monetising your podcasts or listening to podcasts, Sphinx has something to offer.
 
-### Listening Podcasts
+### Listening to Podcasts
 
 Check out the Sphinx Tribes, ideally use a filter for tribes with podcast tags and join one of them. 
 
