@@ -22,6 +22,9 @@ Boosting basically sends a certain amount of sats to the owner of the message yo
 
 ### Paid Messages
 
+1. **Sending Paid Messages**
+> You can share 
+2. **Receiving Paid Messages**
 
 
 ## Sphinx Tribes
