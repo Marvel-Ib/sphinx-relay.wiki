@@ -62,7 +62,7 @@ Check out the Sphinx Tribes, ideally use a filter for tribes with podcast tags a
 
 * Decide how much you would like to contribute to podcaster by **Podcast: sats per minute**
 * Quote on podcast to comment on it. (button with Quote symbol on it)
-* Send sats with boost button! (green button with arrow on it)
+* Send sats with **Boost** button to podcaster! (green button with arrow on it)
 
 ### Become a Podcaster
 
