@@ -20,6 +20,9 @@ Boosting basically sends a certain amount of sats to the owner of the message yo
 * Click the three dots next to the message and boost! 
 * Boost amount will be set to 100 by default. You can set the boost amount as you wish from your Sphinx Profile.
 
+### Paid Messages
+
+
 
 ## Sphinx Tribes
 
