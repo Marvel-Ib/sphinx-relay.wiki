@@ -8,19 +8,25 @@ Whenever you send a direct message to someone in Sphinx, you will be charged 3 s
 
 There will be two different bolts in Sphinx app;
 
-* The one next to your sats shows connection **status of your node.**
-* Other one, appears in chat box of other people or tribes and shows **connection status of your node to other nodes.**
+* The one next to your sats shows the connection **status of your node.**
+* Another one, appears in the chat box of other people or tribes and shows **connection status of your node to other nodes.**
 
 Is the bolt orange? Better check [this article.](https://github.com/stakwork/sphinx-relay/wiki/Troubleshoot#cant-see-messages-in-tribes)
 
-### Paid Messages and Boosting
+### Boosting
+
+Boosting basically sends a certain amount of sats to the owner of the message you choose. 
+
+* Click the three dots next to the message and boost! 
+* Boost amount will be set to 100 by default. You can set the boost amount as you wish from your Sphinx Profile.
+
 
 ## Sphinx Tribes
 
 ### What is a tribe?
 
 Tribes are groups created by Sphinx users to discuss, share and get paid for their podcasts! 
-You can find variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code from your phone or just click join! You are in, in no time! Enjoy listening podcast anonymously! 
+You can find a variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code from your phone or just click join! You are in, in no time! Enjoy listening podcast anonymously! 
 
 ### How to create a tribe?
 
