@@ -12,7 +12,7 @@ You will need to backup your key with following;
 
 `Sphinx > Profile > Backup your key`
 
-With the backed up key, you can login from different devices simultaneously. 
+With the backed up key, you can login from different devices simultaneously by entering the backed up key to "Enter code..." section. 
 
 ![backupkeys](https://sphinx-instructions.s3.amazonaws.com/troubleshoot/backup-keys.png)
 
