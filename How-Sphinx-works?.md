@@ -23,9 +23,14 @@ Boosting basically sends a certain amount of sats to the owner of the message yo
 ### Paid Messages
 
 1. **Sending Paid Messages**
-> You can share 
-2. **Receiving Paid Messages**
+You can send your messages with a request of payment. Other users will be able to preview the context of Paid Messages, only after paying the requested amount. Each person has to pay individually in order to preview Paid Messages.
 
+Enter your message to 'Message' area and amount of sats to 'Price' area, you want as payment.
+
+2. **Receiving Paid Messages**
+Other people can also send messages with a payment request. You will not be able to preview context of Paid messages, unless you pay for it. 
+
+You will see a notice as 'Pay to unlock message' for Paid Messages and amount of sats requested to preview Paid Message.
 
 ## Sphinx Tribes
 
