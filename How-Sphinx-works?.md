@@ -36,7 +36,7 @@ You will see a notice as 'Pay to unlock message' for Paid Messages and amount of
 
 ### What is a tribe?
 
-Tribes are groups created by Sphinx users to discuss, share and get paid for their podcasts! 
+Tribes are groups created by Sphinx users to discuss, share and get paid for their content (ie: podcasts)! 
 You can find a variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code from your phone or just click join! You are in, in no time! Enjoy listening podcast anonymously! 
 
 ### How to create a tribe?
