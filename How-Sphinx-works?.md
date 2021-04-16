@@ -4,6 +4,15 @@
 
 Whenever you send a direct message to someone in Sphinx, you will be charged 3 sats. Your message will be encoded and you will get back your 3 sats, when you receive the confirmation. In total, you should be spending 0 sats. 
 
+### Invite or Add a friend! 
+
+On top of the contact list you will see a button to add contacts. It has two functions; 
+
+1. **New Sphinx:** You can purchase a Lite Node for 2000 sats and give it to a friend! Reminder, lite nodes can not create tribe.
+2. **Already in Sphinx:** In order add someone as a contact, you will need pubkey of others. 
+
+`You can find your pubkey in Profile > Address section.`
+
 ### Bolt Symbols 
 
 There will be two different bolts in Sphinx app;
