@@ -4,6 +4,6 @@ The balance fluctuates because commit fees for channels get renegotiated as the 
 
 ## How does your Sphinx balance is calculated?
 
-``Channel Capacity - Remote Balance - Channel Reserve - Commitment Fee = Disposable Balance (that shows in Sphinx)``
+``Channel Capacity - Remote Balance - Channel Reserve - Commitment Fee = Disposable Balance (Sphinx Balance)``
 
 Since the Commitment Fee is not a fixed variable in the calculation, your Sphinx Balance can increase or decrease. 
