@@ -26,6 +26,8 @@ Important:
 
 Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
+* Make sure you push sats to our side (remote balance), otherwise you won't be able to receive any sats *
+
 ## What's next?
 
 Once your channel is active, we will automatically update the fees on our side so you can chat for free! The script runs every 15 minutes so be patient while the robots take care of it 🤖. If you feel your fees were not lowered, ping us in TG, robots make mistakes too!
