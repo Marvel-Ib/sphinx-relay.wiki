@@ -26,7 +26,7 @@ Important:
 
 Open a channel [manually](https://github.com/stakwork/sphinx-relay/wiki/Open-a-channel-manually)
 
-*Make sure you push sats to our side (remote balance), otherwise you won't be able to receive any sats*
+**Make sure you push sats to our side (remote balance), otherwise you won't be able to receive any sats**
 
 ## What's next?
 
