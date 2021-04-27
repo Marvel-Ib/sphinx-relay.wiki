@@ -10,6 +10,7 @@ Open a channel to our node, keep in mind that:
 
 - Channel size should be 50,000 sats or higher
 - The "push" amount to our routing node should be 2% since 1% is set aside as a channel reserve and is unusable
+- **Make sure you push sats to our side (remote balance), otherwise you won't be able to receive any sats and messages**
 - Set the `sat_per_byte` amount to what [mempool](https://mempool.space) recommends
 
 ```
