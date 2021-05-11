@@ -1,4 +1,4 @@
-## How to login without private key? (iOS/Mac)
+### iOS and Mac only
 
 iCloud Keychain serves as a basic password manager for your iPhone and iPad. Through Keychain, you can save passwords for websites and apps and then retrieve them when you need to sign back into those sites and apps. 
 
