@@ -37,14 +37,9 @@ Show the last 100 log lines (the -nX specifies the amount of lines)
 
 ### For Umbrel 
 
-To check the logs in your Umbrel, you can log in to your Umbrel dashboard, go to Settings, click on the 3 dots and “view system logs”
+After opening the Umbrel interface
 
-![umbrellog](https://sphinx-instructions.s3.amazonaws.com/troubleshoot/umbrel-settings.png)
-
-Or alternatively you can visit this url (if you are connected to the same network);
-
-`http://umbrel.local/logs/?filter=sphinx-relay`
-
+`Settings > Troubleshoot`
 
 ***
 
