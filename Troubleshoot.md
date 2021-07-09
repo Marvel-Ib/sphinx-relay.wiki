@@ -13,7 +13,7 @@ Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including
 * Sphinx app in VPN
 * Settings in Orbot, disable “Prefer IPv6 Connections”
 
-Kotlin Android App supports TOR natively, it does not require a TOR proxy.
+Kotlin Android App supports TOR natively, **it does not require a TOR proxy.**
 
 # Windows 
 
