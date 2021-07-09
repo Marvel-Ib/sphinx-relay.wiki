@@ -7,7 +7,7 @@ Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including
 
 # Android
 
-### Android connection is not working over Tor? 
+### React Native Android app connection is not working over Tor? 
 * Android requires Orbot (In the Play Store) to establish a connection with Relay over Tor”
 * Make sure that you are using Orbot in **VPN mode.** 
 * Sphinx app in VPN
