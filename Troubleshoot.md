@@ -8,10 +8,12 @@ Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including
 # Android
 
 ### React Native Android app connection is not working over Tor? 
-* Android requires Orbot (In the Play Store) to establish a connection with Relay over Tor”
+* React Native Android app requires Orbot (In the Play Store) to establish a connection with Relay over Tor”
 * Make sure that you are using Orbot in **VPN mode.** 
 * Sphinx app in VPN
 * Settings in Orbot, disable “Prefer IPv6 Connections”
+
+Kotlin Android App supports TOR natively, it does not require a TOR proxy.
 
 # Windows 
 
