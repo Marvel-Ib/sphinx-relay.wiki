@@ -44,16 +44,13 @@ Please follow [this guide](https://github.com/stakwork/sphinx-relay/wiki/Creatin
 
 ### Umbrel with Sphinx on Android
 
-The current version of of Sphinx on Android requires Orbot.
+The currently we have two Android apps and React Native (non-Kotlin) version requires Orbot.
 
 1. Download Sphinx for Android, Linux, or Windows -> https://sphinx.chat
 2. Install Orbot
 3. Configure Orbot with VPN On and IPv6 Disabled
 
 <screenshots of setting>
-
-
-
 
 ### Umbrel with Sphinx on iOS
 
