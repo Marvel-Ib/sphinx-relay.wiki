@@ -50,6 +50,8 @@ The currently we have two Android apps and React Native (non-Kotlin) version req
 2. Install Orbot
 3. Configure Orbot with VPN On and IPv6 Disabled
 
+**Kotlin Android App supports TOR natively, it does not require a TOR proxy.**
+
 <screenshots of setting>
 
 ### Umbrel with Sphinx on iOS
