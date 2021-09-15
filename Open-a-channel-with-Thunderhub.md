@@ -17,7 +17,7 @@
 *  Make sure to select Auto for the Fee option to pay for the transaction to be recorded unless you are confident in setting a specific fee.
 *  Make sure to select "Public" as the channel unless you know how to share routing hints with your contacts.
 * Make sure you push sats to our side (remote balance), otherwise you won't be able to receive any sats and messages.
-*  Once your channel is **confirmed**, set base_fee to 0 and fee_rate to 0.000001 (Our routing nodes will do the same on our end.)
+*  Once your channel is **confirmed**, set base_fee to 0 and fee_rate to 0.003 (Our routing nodes will do the same on our end.)
 
 
 ![](https://sphinx-instructions.s3.amazonaws.com/thunderhub-4.png)
