@@ -25,5 +25,5 @@ Once your channel is **confirmed**, update your channel policy:
 
 `chan_point` refers to the `channel_point` of your channel in the `listchannels` command
 ```
-lncli updatechanpolicy --base_fee_msat=0 --fee_rate=0.000001 --time_lock_delta=40 --chan_point=***        
+lncli updatechanpolicy --base_fee_msat=0 --fee_rate=0.003 --time_lock_delta=40 --chan_point=***        
 ```
