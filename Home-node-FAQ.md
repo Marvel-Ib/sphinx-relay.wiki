@@ -9,7 +9,7 @@ A channel is a special bitcoin transaction that locks up bitcoin for use between
 ## Is your node ready?
 
 * Your node has to be in sync with the bitcoin blockchain in order to open a channel (this can be in normal or the faster neutrino mode)
-* You have to have some bitcoin (recommend at least .01 or 100,000 satoshis)
+* You have to have some bitcoin (recommend at least .001 or 100,000 satoshis)
 
 Now open a channel:
 You can connect to any node, but for your first channel you can link to one of ours to minimize errors:
