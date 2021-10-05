@@ -2,7 +2,9 @@
 
 Tribe creation is only supported in our iOS and Android apps at the moment.
 
-You **can't** create Tribes if you're on a Lite node, only on a **Dedicated** or **Home** node
+You **can't** create Tribes if you're on a Lite node, only on a **Dedicated** or **Home** node.
+
+Also, please keep that in mind **uninstalling Sphinx Relay** on your node will delete your account and everything associated with it such as **tribes you own**, chats and tribes you are in. 
 
 ## Understood, show me how to do it!
 
@@ -34,3 +36,4 @@ You **can't** create Tribes if you're on a Lite node, only on a **Dedicated** or
 - Time to Stake (Anti Spam Feature): Time to wait until your "Amount to Stake" is going to be returned. If the owner of the tribes decides you're spamming, they can kick you out of the Tribe and keep your "Amount to Stake".
 - App URL: URL of your app integrated with Sphinx, this will display a popup window when your Tribe is accessed by a user.
 - Feed URL: URL of your RSS feed, used by Podcasters to show their Podcasts, this basically turns your Tribe into a Podcast Listener.
+
