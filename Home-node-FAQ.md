@@ -44,7 +44,7 @@ Please follow [this guide](https://github.com/stakwork/sphinx-relay/wiki/Creatin
 
 ### Umbrel with Sphinx on Android
 
-* Search for "Sphinx Chat" on the App Store for iOS or MacOS
+* Search for "Sphinx Chat" on the Play Store
 
 **Kotlin Android App supports TOR natively, it does not require a TOR proxy.**
 
