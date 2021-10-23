@@ -5,16 +5,6 @@ You can find answers for frequently asked questions!
 Make sure that your software is all updated (Umbrel/myNode/Raspiblitz) including Relay and Sphinx. 
 > You can find latest version of Sphinx in [App Store](https://www.apple.com/app-store/) and in [our website.](https://sphinx.chat/)
 
-# Android
-
-### React Native Android app connection is not working over Tor? 
-* React Native Android app requires Orbot (In the Play Store) to establish a connection with Relay over Tor
-* Make sure that you are using Orbot in **VPN mode.** 
-* Sphinx app in VPN
-* Settings in Orbot, disable “Prefer IPv6 Connections”
-
-Kotlin Android App supports TOR natively, **it does not require a TOR proxy.**
-
 # Windows 
 
 ### Windows connection is not working over Tor? 
