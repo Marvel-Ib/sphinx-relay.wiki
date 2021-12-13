@@ -2,23 +2,23 @@
 
 ### How messaging works in Sphinx?
 
-Whenever you send a direct message to someone in Sphinx, you will be charged 3 sats. Your message will be encoded and you will get back your 3 sats, when you receive the confirmation. In total, you should be spending 0 sats. 
+Whenever you send a direct message to someone in Sphinx, you will be charged 3 sats. Your message will be encoded and you will get back your 3 sats when you receive the confirmation. In total, you should be spending 0 sats. 
 
 ### Invite or Add a friend! 
 
-On top of the contact list you will see a button to add contacts. It has two functions; 
+On top of the contact list, you will see a button to add contacts. It has two functions; 
 
-1. **New Sphinx:** You can purchase a lite node and give it to a friend! Reminder, lite nodes can not create tribe.
-2. **Already in Sphinx:** In order add someone as a contact, you will need pubkey of others. 
+1. **New Sphinx:** You can purchase a lite node and give it to a friend! Reminder, lite nodes can not create tribes.
+2. **Already in Sphinx:** In order to add someone as a contact, you will need the pubkey of others. If the person you want to add as a contact is using a Lite Node, do not forget to paste the whole pubkey (with route hint) to the address section.
 
 `You can find your pubkey in Profile > Address section.`
 
 ### Bolt Symbols 
 
-There will be two different bolts in Sphinx app;
+There will be two different bolts in the Sphinx app;
 
 * The one next to your sats shows the connection **status of your node.**
-* Another one, appears in the chat box of other people or tribes and shows **connection status of your node to other nodes.**
+* Another one, appears in the chatbox of other people or tribes and shows **connection status of your node to other nodes.**
 
 Is the bolt orange? Better check [this article.](https://github.com/stakwork/sphinx-relay/wiki/Troubleshoot#cant-see-messages-in-tribes)
 
@@ -35,19 +35,19 @@ Boosting basically sends a certain amount of sats to the owner of the message yo
 1. **Sending Paid Messages**
 You can send your messages with a request of payment. Other users will be able to preview the context of Paid Messages, only after paying the requested amount. Each person has to pay individually in order to preview Paid Messages.
 
-Enter your message to 'Message' area and amount of sats to 'Price' area, you want as payment.
+Enter your message to the 'Message' area and the number of sats to the 'Price' area, you want as payment.
 
 2. **Receiving Paid Messages**
-Other people can also send messages with a payment request. You will not be able to preview context of Paid messages, unless you pay for it. 
+Other people can also send messages with a payment request. You will not be able to preview the context of Paid messages unless you pay for it. 
 
-You will see a notice as 'Pay to unlock message' for Paid Messages and amount of sats requested to preview Paid Message.
+You will see a notice as 'Pay to unlock message' for Paid Messages and the number of sats requested to preview Paid Message.
 
 ## Sphinx Tribes
 
 ### What is a tribe?
 
-Tribes are groups created by Sphinx users to discuss, share and get paid for their content (ie: podcasts)! 
-You can find a variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! Only thing you need to find an interesting tribe for yourself and scan the QR code from your phone or just click join on your desktop app! You are in, in no time! Enjoy listening podcast anonymously! 
+Tribes are groups created by Sphinx users to discuss, share, and get paid for their content (ie: podcasts)! 
+You can find a variety of [Sphinx Tribes](https://tribes.sphinx.chat/t/orangepillpodcast1) here! The only thing you need is to find an interesting tribe for yourself and scan the QR code from your phone or just click join on your desktop app! You are in, in no time! Enjoy listening to podcasts anonymously! 
 
 ### How to create a tribe?
 
@@ -59,20 +59,20 @@ Check it out [here.](https://github.com/stakwork/sphinx-relay/wiki/Creating-a-Tr
 
 ### How to exit a tribe?
 
-Find the tribe you want to leave on your contact list, click and open it. Now you are in the tribe, click the title. It will take you a new screen, in this page click the 'three dot expansion' and you will see 'Exit Tribe' option. 
+Find the tribe you want to leave on your contact list, click and open it. Now you are in the tribe, click the title. It will take you a new screen, in this page click the 'three-dot expansion' and you will see the 'Exit Tribe' option. 
 
 
 ## Podcasts in Sphinx
 
-If you are interested in monetising your podcasts or listening to podcasts, Sphinx has something to offer.
+If you are interested in monetizing your podcasts or listening to podcasts, Sphinx has something to offer.
 
 ### Listening to Podcasts
 
 Check out the Sphinx Tribes, ideally use a filter for tribes with podcast tags and join one of them. 
 
 * Decide how much you would like to contribute to podcaster by **Podcast: sats per minute**
-* Quote on podcast to comment on it. (button with Quote symbol on it)
-* Send sats with **Boost** button to podcaster! (green button with arrow on it)
+* Quote on the podcast to comment on it. (button with Quote symbol on it)
+* Send sats with the **Boost** button to podcaster! (green button with an arrow on it)
 
 ### Become a Podcaster
 
