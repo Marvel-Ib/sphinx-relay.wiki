@@ -3,7 +3,6 @@
 ### How messaging works in Sphinx?
 
 Whenever you send a direct message to someone in Sphinx, you will be charged 3 sats. Your message will be encoded and you will get back your 3 sats when you receive the confirmation. In total, you should be spending 0 sats. 
-#### 
 
 ### Invite or Add a friend! 
 
