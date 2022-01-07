@@ -2,7 +2,7 @@
 
 ### How messaging works in Sphinx?
 
-Whenever you send a direct message to someone in Sphinx, you will be charged 3 sats. Your message will be encoded and you will get back your 3 sats when you receive the confirmation. In total, you should be spending 0 sats. 
+Messages will travel over the Lightning Network with 3 sats keysends (transactions with no invoice). Once you get a confirmation for the message you sent, you will receive your 3 sats payments back. This protocol makes messaging on Sphinx free. 
 
 ### Invite or Add a friend! 
 
