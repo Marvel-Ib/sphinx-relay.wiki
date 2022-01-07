@@ -3,13 +3,14 @@
 ### How messaging works in Sphinx?
 
 Whenever you send a direct message to someone in Sphinx, you will be charged 3 sats. Your message will be encoded and you will get back your 3 sats when you receive the confirmation. In total, you should be spending 0 sats. 
+#### 
 
 ### Invite or Add a friend! 
 
 On top of the contact list, you will see a button to add contacts. It has two functions; 
 
 1. **New Sphinx:** You can purchase a lite node and give it to a friend! Reminder, lite nodes can not create tribes.
-2. **Already in Sphinx:** In order to add someone as a contact, you will need the pubkey of others. If the person you want to add as a contact is using a Lite Node, do not forget to paste the whole pubkey (with route hint) to the address section.
+2. **Already in Sphinx:** In order to add someone as a contact, you will need the pubkey of others. If the person you want to add as contact is using a Lite Node, do not forget to paste the whole pubkey (with route hint) to the address section.
 
 `You can find your pubkey in Profile > Address section.`
 
