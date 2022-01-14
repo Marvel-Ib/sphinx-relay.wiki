@@ -8,7 +8,7 @@ Messages will travel over the Lightning Network with 3 sats keysends (transactio
 
 The cost for every message will be calculated as follows considering that there is no routing fee; 
 
-Keysend + Amount to Stake  + Price Per Message
+`Keysend + Amount to Stake  + Price Per Message`
 
 * Keysend is 3 sats for every message and it will return to you once you get a confirmation for the message you sent. 
 * Amount to Stake - Amount of sats to be "held" by the Tribe per message, works in conjunction with Time to Stake. If the owner of the tribes decides you're spamming, they can kick you out of the Tribe and keep your "Amount to Stake". If the tribe owner decides contrary, your sats will return back when Time to Stake is up.
