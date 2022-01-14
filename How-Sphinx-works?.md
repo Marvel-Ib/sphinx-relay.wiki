@@ -7,6 +7,7 @@ Messages will travel over the Lightning Network with 3 sats keysends (transactio
 ### Cost of Messages in Sphinx Tribes
 
 The cost for every message will be calculated as follows considering that there is no routing fee; 
+
 Keysend + Amount to Stake  + Price Per Message
 
 * Keysend is 3 sats for every message and it will return to you once you get a confirmation for the message you sent. 
